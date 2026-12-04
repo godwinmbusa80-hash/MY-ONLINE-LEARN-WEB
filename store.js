@@ -4,7 +4,7 @@ const online = Boolean(CONFIG.supabaseUrl && CONFIG.supabaseKey);
 /* ---------- DEMO MODE: saved inside this browser (IndexedDB) ---------- */
 function openDB() {
   return new Promise((resolve, reject) => {
-    const request = indexedDB.open("phantomBills", 1);
+    const request = indexedDB.open("phantombillz", 1);
     request.onupgradeneeded = () => {
       request.result.createObjectStore("songs", { keyPath: "id" });
     };
