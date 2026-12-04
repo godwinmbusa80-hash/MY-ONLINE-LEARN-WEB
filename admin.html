@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Artist Studio | Phantom Bills</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+  <header id="header"></header>
+
+  <main class="container narrow">
+    <h1>Artist studio</h1>
+    <p id="mode-note" class="note"></p>
+
+    <form id="login-form" class="panel" hidden>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Password <input name="password" type="password" required></label>
+      <button class="btn">Log in</button>
+    </form>
+
+    <section id="studio" hidden>
+      <form id="upload-form" class="panel">
+        <h2>Upload a new song</h2>
+        <label>Song title <input name="title" maxlength="100" required></label>
+        <label>Audio file (MP3 recommended) <input name="audio" type="file" accept="audio/*" required></label>
+        <label>Cover picture (optional) <input name="cover" type="file" accept="image/*"></label>
+        <button class="btn">Upload</button>
+      </form>
+      <p>To delete a song or comment, go to the Music page while logged in.</p>
+      <button id="logout" class="btn outline" hidden>Log out</button>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="store.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
