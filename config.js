@@ -14,3 +14,6 @@ const CONFIG = {
     YouTube: "https://youtube.com/"
   }
 };
+
+https://jxlihoqnddoyinopkiyu.supabase.co,
+sb_publishable_qsk7XPjO71CWUOjsBfx4vg_pH1BEPux,
