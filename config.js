@@ -4,12 +4,12 @@ const CONFIG = {
   supabaseUrl: "https://jxlihoqnddoyinopkiyu.supabase.co",
   supabaseKey: "sb_publishable_qsk7XPjO71CWUOjsBfx4vg_pH1BEPux", // publishable key only, NEVER the secret key
 
-  email: "booking@example.com",
-  phone: "+256 700 000000",
-  whatsapp: "256700000000", // digits only
+  email: " phantombillzug@gmail.com",
+  phone: "+256 768785714",
+  whatsapp: "+256744002481", // digits only
   socials: {
     Instagram: "https://instagram.com/",
-    TikTok: "https://tiktok.com/",
-    YouTube: "https://youtube.com/"
+    TikTok: "https://tiktok.com/@phantombillz",
+    Boomplay: "https://www.boomplay.com/share/shareUser/190547796?srModel=COPYLINK&srList=ANDROID"
   }
 };
