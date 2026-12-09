@@ -32,14 +32,14 @@ function buildLayout() {
                  ["about", "about.html", "About"], ["contact", "contact.html", "Contact"]];
   $("#header").innerHTML = `
     <nav>
-      <a class="logo" href="index.html">PHANTOM billz</a>
+      <a class="logo" href="index.html">nayeli mummio</a>
       <button class="btn outline small menu-btn">Menu</button>
       <div class="links">
         ${links.map(([id, url, name]) => `<a href="${url}" class="${id === page ? "active" : ""}">${name}</a>`).join("")}
       </div>
     </nav>`;
   $(".menu-btn").onclick = () => $(".links").classList.toggle("open");
-  $("#footer").innerHTML = `&copy; ${new Date().getFullYear()} Phantom billz. All rights reserved.
+  $("#footer").innerHTML = `&copy; ${new Date().getFullYear()} nayeli mummio. All rights reserved.
     &middot; <a href="admin.html">Artist login</a>`;
 }
 
@@ -124,7 +124,7 @@ async function shareSong(song) {
   const url = new URL("music.html#song-" + song.id, location.href).href;
   try {
     if (navigator.share) {
-      await navigator.share({ title: song.title + " by Phantom billz", url });
+      await navigator.share({ title: song.title + " by nayeli mummio", url });
     } else {
       await navigator.clipboard.writeText(url);
       toast("Link copied!");
@@ -142,7 +142,7 @@ async function downloadSong(song) {
   const link = make("a");
   link.href = URL.createObjectURL(blob);
   const type = blob.type.includes("wav") ? "wav" : blob.type.includes("mp4") ? "m4a" : "mp3";
-  link.download = "Phantom billz - " + song.title + "." + type;
+  link.download = "nayeli mummio - " + song.title + "." + type;
   document.body.append(link);
   link.click();
   link.remove();

@@ -1,4 +1,4 @@
-# Phantom billz website
+# nayeli mummio website
 
 ## 1. Run it on your computer
 1. Unzip the folder and open it in VS Code (File > Open Folder).
